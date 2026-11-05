@@ -7,17 +7,35 @@
     <generator>Source Themes academia (https://sourcethemes.com/academic/)</generator>
     <language>en-uk</language>
     <copyright>Copyright &amp;copy; {year}</copyright>
-    <lastBuildDate>Mon, 07 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 05 Nov 2026 00:00:00 +0000</lastBuildDate>
     
 	    <atom:link href="https://jjwalton.github.io/authors/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
+      <title>Andrew Mitchell</title>
+      <link>https://jjwalton.github.io/authors/andrew-mitchell/</link>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://jjwalton.github.io/authors/andrew-mitchell/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>James Walton</title>
       <link>https://jjwalton.github.io/authors/james-walton/</link>
-      <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>https://jjwalton.github.io/authors/james-walton/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Michael Whittaker</title>
+      <link>https://jjwalton.github.io/authors/michael-whittaker/</link>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://jjwalton.github.io/authors/michael-whittaker/</guid>
       <description></description>
     </item>
     
@@ -54,15 +72,6 @@
       <pubDate>Thu, 06 Mar 2025 00:00:00 +0000</pubDate>
       
       <guid>https://jjwalton.github.io/authors/neil-manibo/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Michael Whittaker</title>
-      <link>https://jjwalton.github.io/authors/michael-whittaker/</link>
-      <pubDate>Thu, 11 Jul 2024 00:00:00 +0000</pubDate>
-      
-      <guid>https://jjwalton.github.io/authors/michael-whittaker/</guid>
       <description></description>
     </item>
     
